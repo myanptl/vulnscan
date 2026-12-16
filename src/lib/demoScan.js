@@ -62,7 +62,7 @@ export const DEMO_SCAN = {
       description:
         'A live-looking API key is committed in source. Anyone with repo access (or the git history) can use it.',
       fix_recommendation:
-        'Move the key to an environment variable and rotate it. Add a secret scanner (e.g. keyhound) to CI.',
+        'Move the key to an environment variable and rotate it. Add a secret scanner (e.g. gitleaks) to CI.',
     },
     {
       id: 'demo-4',
